@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Python package directories
+*.egg-info/
+dist/
+build/
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Hugging Face cache (optional if you don't want to push large model files)
+.cache/
+~/.cache/huggingface/
+.huggingface/
+
+# Model files (large files that should be downloaded rather than stored in git)
+*.pt
+*.pth
+*.bin
+*.onnx
+*.model
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints
+
+# Git LFS (large binary files, if using LFS)
+*.bin
